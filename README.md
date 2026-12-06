@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/nithigale/nithigale/main/assets/banner.gif" alt="Animated terminal banner: $ whoami, Christopher Nithigale, Computer Science student at Senac" width="100%">
 
-I'm a Computer Science student at Senac, focused on C, SQL and web development. This is where I keep what I build for my courses: data structures and sorting in C, SQL exercises, and responsive web pages.
+I'm a Computer Science student at Senac, focused on C, SQL and web development. This is where I keep what I build for my courses: data structures and sorting in C, SQL exercises, and responsive web pages. Looking for a software development internship.
 
 <p>
   <img src="https://img.shields.io/badge/C-2B3036?style=for-the-badge&logo=c&logoColor=F5A623" alt="C" height="28">
@@ -14,11 +14,11 @@ I'm a Computer Science student at Senac, focused on C, SQL and web development. 
 
 ### Featured
 
-> **[EP-Algoritmos-II](https://github.com/nithigale/EP-Algoritmos-II)**
->
-> Ticket system in C built on two FIFO queues, one general and one priority. Priority tickets are always called first, and each queue keeps arrival order. A JavaScript demo in the browser mirrors the C logic. Team project for Algorithms II.
->
-> **[Live demo](https://nithigale.github.io/EP-Algoritmos-II/)** · [Source code](https://github.com/nithigale/EP-Algoritmos-II)
+**Queue Management System** · [EP-Algoritmos-II](https://github.com/nithigale/EP-Algoritmos-II)
+
+Ticket system in C built on two FIFO queues, one general and one priority. Priority tickets are always called first, and each queue keeps arrival order. A JavaScript demo in the browser mirrors the C logic. Team project for Algorithms II.
+
+**[Live demo](https://nithigale.github.io/EP-Algoritmos-II/)** · [Source code](https://github.com/nithigale/EP-Algoritmos-II)
 
 ### More projects
 
@@ -32,13 +32,7 @@ I'm a Computer Science student at Senac, focused on C, SQL and web development. 
 
 ## `~/education`
 
-Looking for a software development internship.
-
-- **B.Sc. in Computer Science**, Senac São Paulo. February 2026 to expected December 2029.
-- **English** studies at CCAA.
-- **HTML5 & CSS3, Modules 1 and 2**, Curso em Vídeo. 80 hours in total, completed in 2024.
-- **Build a Simple Website with HTML, CSS, and JavaScript**, Fundação Bradesco, 2024.
-
-## `~/contact`
-
-- [LinkedIn](https://www.linkedin.com/in/christopher-nithigale-596890317/)
+- **B.Sc. in Computer Science**, Senac São Paulo, Feb 2026 to Dec 2029 (expected)
+- **English**, studying at CCAA
+- **HTML5 & CSS3** (Modules 1 and 2), Curso em Vídeo, 80 hours, completed 2024
+- **Build a Simple Website with HTML, CSS, and JavaScript**, Fundação Bradesco, 2024
